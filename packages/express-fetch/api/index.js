@@ -16,9 +16,8 @@ app.use(express.json());
 app.use(cors({
   origin: [
     "http://localhost:3000",
-    "https://TeamChain.netlify.app",
-    "https://TeamChain.vercel.app",
-    "https://team-chain-v2.vercel.app"
+    "https://teamchain.vercel.app",
+    "https://teamchain.nuglab.my.id"
   ],
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true
